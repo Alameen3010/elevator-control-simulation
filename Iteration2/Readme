@@ -1,5 +1,5 @@
 Group-5-SYSC3303
-Designing and implementing an elevator simulator system
+Adding state machines for scheduler and elevator subsystems, preparing for multi-elevator coordination to maximize passenger throughput in subsequent iterations.
 
 February 17, 2024
 
@@ -7,13 +7,13 @@ SYSC 3303 - Project Group 5 - Iteration 2
 
 Group members and tasks:
 
-Alameen Alliu ([REDACTED]): 
+Alameen Alliu ([REDACTED]): Elevator Subsystem
 
 Taran Basati ([REDACTED]): JUnit Testing
 
 Rozba Hakam ([REDACTED]): State Diagram, ReadMe
 
-Ilyes Outaleb ([REDACTED]): 
+Ilyes Outaleb ([REDACTED]): Scheduler Subsystem
 
 Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
 
