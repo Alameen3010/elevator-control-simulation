@@ -19,6 +19,7 @@ Ilyes Outaleb ([REDACTED]): Main Class, Scheduler Class, Box Class, Floor Class
 
 Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
 
+------------------------------------------------------------------------------------------------------
 Iteration 2:
 Alameen Alliu ([REDACTED]): Elevator Subsystem
 
@@ -30,6 +31,7 @@ Ilyes Outaleb ([REDACTED]): Scheduler Subsystem
 
 Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
 
+------------------------------------------------------------------------------------------------------
 Iteration 3: 
 Alameen Alliu ([REDACTED]): UDP integration
 
