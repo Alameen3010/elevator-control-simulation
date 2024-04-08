@@ -50,7 +50,7 @@ Alameen Alliu ([REDACTED]): Diagrams
 
 Taran Basati ([REDACTED]): Modified Message, Scheduler and Elevator classes to implement Faults and Timing for States, made Readme.
 
-Ilyes Outaleb ([REDACTED]): Modified Sequence Diagram and Implementation of Transient Faults.
+Ilyes Outaleb ([REDACTED]): Modified State Diagram and Implementation of Transient Faults.
 
 Rozba Hakam ([REDACTED]): Testing
 
