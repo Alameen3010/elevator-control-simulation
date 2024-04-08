@@ -27,7 +27,7 @@ Taran Basati ([REDACTED]): JUnit Testing
 
 Rozba Hakam ([REDACTED]): State Diagram, ReadMe
 
-Ilyes Outaleb ([REDACTED]): Scheduler Subsystem, Elevator Subsystem
+Ilyes Outaleb ([REDACTED]): Scheduler Subsystem, Elevator Subsystem, Sequence Diagram
 
 Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
 
