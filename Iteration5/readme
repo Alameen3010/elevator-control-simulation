@@ -58,15 +58,15 @@ Ali Zaid ([REDACTED]): Testing
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 Iteration 5: 
-Alameen Alliu ([REDACTED]): User Interface
+Alameen Alliu ([REDACTED]): User Interface, GUI Updater
 
 Taran Basati ([REDACTED]): Testing and Measurements
 
-Ilyes Outaleb ([REDACTED]): Implemented Capacity and created ElevatorManager.
+Ilyes Outaleb ([REDACTED]): Implemented Capacity and created ElevatorManager, provided User Interface values.
 
 Rozba Hakam ([REDACTED]): Diagrams and Final Report
 
-Ali Zaid ([REDACTED]): User Interface
+Ali Zaid ([REDACTED]): User Interface and GUI Updater
 
 Iteration Description: 
 
@@ -78,6 +78,7 @@ Files Description:
 
 
 
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 Set up instructions: 
-
+Scalabiltiy: Change the number of Elevators field in scheduler, elevatorManager and ElevatorUserInterface.
