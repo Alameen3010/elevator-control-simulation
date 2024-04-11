@@ -20,6 +20,8 @@ import static java.lang.Math.abs;
  * Integrated it with Iteration 1
  * Edited: Ilyes Outaleb ([REDACTED])
  * @version March 10, 2024
+ * Edited: Ilyes Outaleb ([REDACTED])
+ *@version April 8 2024
  */
 public class Elevator implements Runnable {
 
