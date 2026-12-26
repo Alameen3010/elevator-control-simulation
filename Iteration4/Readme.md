@@ -9,52 +9,52 @@ SYSC 3303 - Project Group 5 - Iteration 4
 Group members and tasks:
 
 Iteration 1:
-Alameen Alliu ([REDACTED]): Elevator Class
+Alameen Alliu: Elevator Class
 
-Taran Basati ([REDACTED]): JUnit Testing
+Taran Basati: JUnit Testing
 
-Rozba Hakam ([REDACTED]): Floor Class 
+Rozba Hakam: Floor Class 
 
-Ilyes Outaleb ([REDACTED]): Main Class, Scheduler Class, Box Class, Floor Class 
+Ilyes Outaleb: Main Class, Scheduler Class, Box Class, Floor Class 
 
-Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
+Ali Zaid: UML Class and Sequence Diagram, ReadMe
 
 ------------------------------------------------------------------------------------------------------
 Iteration 2:
-Alameen Alliu ([REDACTED]): Elevator Subsystem
+Alameen Alliu: Elevator Subsystem
 
-Taran Basati ([REDACTED]): JUnit Testing
+Taran Basati: JUnit Testing
 
-Rozba Hakam ([REDACTED]): State Diagram, ReadMe
+Rozba Hakam: State Diagram, ReadMe
 
-Ilyes Outaleb ([REDACTED]): Scheduler Subsystem, Elevator Subsystem, Sequence Diagram
+Ilyes Outaleb: Scheduler Subsystem, Elevator Subsystem, Sequence Diagram
 
-Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
+Ali Zaid: UML Class and Sequence Diagram, ReadMe
 
 ------------------------------------------------------------------------------------------------------
 Iteration 3: 
-Alameen Alliu ([REDACTED]): UDP integration
+Alameen Alliu: UDP integration
 
-Taran Basati ([REDACTED]): JUnit Testing
+Taran Basati: JUnit Testing
 
-Rozba Hakam ([REDACTED]): Testing and scheduling
+Rozba Hakam: Testing and scheduling
 
-Ilyes Outaleb ([REDACTED]): Fixed Iteration 2, UDP integration, Modified Floor, Scheduler and Elevator to implement scheduling algorithm, made Request class and Readme.
+Ilyes Outaleb: Fixed Iteration 2, UDP integration, Modified Floor, Scheduler and Elevator to implement scheduling algorithm, made Request class and Readme.
 
-Ali Zaid ([REDACTED]): Pushed requests from Floor to Scheduler
+Ali Zaid: Pushed requests from Floor to Scheduler
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
 Iteration 4: 
-Alameen Alliu ([REDACTED]): Diagrams
+Alameen Alliu: Diagrams
 
-Taran Basati ([REDACTED]): Modified Message, Scheduler and Elevator classes to implement Faults and Timing for States, made Readme.
+Taran Basati: Modified Message, Scheduler and Elevator classes to implement Faults and Timing for States, made Readme.
 
-Ilyes Outaleb ([REDACTED]): Modified State Diagram and Implementation of Transient Faults.
+Ilyes Outaleb: Modified State Diagram and Implementation of Transient Faults.
 
-Rozba Hakam ([REDACTED]): Testing
+Rozba Hakam: Testing
 
-Ali Zaid ([REDACTED]): Testing
+Ali Zaid: Testing
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
