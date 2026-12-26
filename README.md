@@ -39,8 +39,8 @@ The final implementation integrates elevator, floor, and scheduler subsystems wi
 - Design and implement a distributed elevator simulation using Java.
 - Establish communication between independent subsystems using UDP.
 - Coordinate passenger requests across multiple elevators.
-- Implement fault detection and recovery mechanisms.
-- Support configurable elevator capacity and system scalability.
+- Implement fault handling and request redistribution mechanisms.
+- Support elevator capacity management and system scalability.
 - Visualize elevator operations and performance metrics through a graphical interface.
 - Apply iterative development, software testing, and engineering documentation practices.
 
@@ -155,7 +155,7 @@ The project includes multiple engineering diagrams documenting its structure, co
 
 ### Timing Diagram
 
-![Timing Diagram](Iteration5/TimingDiagram.png)
+![Timing Diagram](Iteration5/TimingDIagram.png)
 
 ## Testing and Fault Handling
 
@@ -210,7 +210,7 @@ Group-5-SYSC3303/
 │   ├── SchedulerTest.java
 │   ├── SequenceDiagram.png
 │   ├── StateDiagram.png
-│   ├── TimingDiagram.png
+│   ├── TimingDIagram.png
 │   ├── UI
 │   └── readme.md
 └── README.md
