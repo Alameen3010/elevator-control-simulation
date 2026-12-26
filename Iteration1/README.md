@@ -9,15 +9,15 @@ SYSC 3303 - Project Group 5 - Iteration 1
 Group members and tasks:
 
 
-Alameen Alliu ([REDACTED]): Elevator Class
+Alameen Alliu: Elevator Class
 
-Taran Basati ([REDACTED]): JUnit Testing
+Taran Basati: JUnit Testing
 
-Rozba Hakam ([REDACTED]): Floor Class 
+Rozba Hakam: Floor Class 
 
-Ilyes Outaleb ([REDACTED]): Main Class, Scheduler Class, Box Class, Floor Class 
+Ilyes Outaleb: Main Class, Scheduler Class, Box Class, Floor Class 
 
-Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
+Ali Zaid: UML Class and Sequence Diagram, ReadMe
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
