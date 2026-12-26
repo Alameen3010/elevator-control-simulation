@@ -7,15 +7,15 @@ SYSC 3303 - Project Group 5 - Iteration 2
 
 Group members and tasks:
 
-Alameen Alliu ([REDACTED]): Elevator Subsystem
+Alameen Alliu: Elevator Subsystem
 
-Taran Basati ([REDACTED]): JUnit Testing
+Taran Basati: JUnit Testing
 
-Rozba Hakam ([REDACTED]): State Diagram, ReadMe
+Rozba Hakam: State Diagram, ReadMe
 
-Ilyes Outaleb ([REDACTED]): Scheduler Subsystem
+Ilyes Outaleb: Scheduler Subsystem
 
-Ali Zaid ([REDACTED]): UML Class and Sequence Diagram, ReadMe
+Ali Zaid: UML Class and Sequence Diagram, ReadMe
 
 Iteration Description:
 This iteration focuses on adding state machines for the scheduler and elevator subsystems, assuming a single elevator setup, with plans to optimize passenger throughput through multi-elevator coordination in future iterations.
