@@ -190,7 +190,7 @@ These scenarios demonstrate the team's approach to fault-tolerant system design 
 ## Repository Structure
 
 ```text
-Group-5-SYSC3303/
+elevator-control-simulation/
 ├── Iteration1/
 ├── Iteration2/
 ├── Iteration3/
@@ -232,7 +232,7 @@ The following instructions are based on the original academic project documentat
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Alameen3010/Group-5-SYSC3303.git
+   git clone https://github.com/Alameen3010/elevator-control-simulation.git
    ```
 
 2. Navigate to the `Iteration5` directory.
